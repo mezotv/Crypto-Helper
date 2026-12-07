@@ -28,7 +28,7 @@
     "discord-api-types": "^0.36.0",
     "discord-hybrid-sharding": "^1.6.2",
     "dotenv": "^16.0.0",
-    "glob": "^8.0.0",
+    "glob": "^14.0.6",
     "hashify-matchify": "^1.0.0",
     "interactions.js": "^1.1.1",
     "mongoose": "^6.4.6",
